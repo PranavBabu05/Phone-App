@@ -1,0 +1,17 @@
+{
+  "contacts": [
+    {
+      "id": "3",
+      "name": "Mia Nguyen",
+      "phone": "5552468101",
+      "email": "mia.nguyen@example.com"
+    },
+    {
+      "name": "PRANAV BABU B",
+      "phone": "6379456216",
+      "email": "pranavbabub23baio42@skasc.ac.in",
+      "id": "k1MFMTjL3Z8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

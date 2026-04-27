@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phonebook App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <h1>Phonebook App</h1>
+    </header>
+
+    <section class="controls">
+      <div class="search-box">
+        <label for="searchInput">Search contacts</label>
+        <input id="searchInput" type="search" placeholder="Search by name..." />
+      </div>
+      <div id="statusMessage" class="status-message hidden"></div>
+    </section>
+
+    <section class="form-card">
+      <h2 id="formTitle">Add new contact</h2>
+      <form id="contactForm">
+        <div class="field-group">
+          <label for="nameInput">Name</label>
+          <input id="nameInput" name="name" type="text" placeholder="Full name" />
+          <div class="error-message" id="nameError"></div>
+        </div>
+
+        <div class="field-group">
+          <label for="phoneInput">Phone Number</label>
+          <input id="phoneInput" name="phone" type="tel" placeholder="10-digit phone" maxlength="10" />
+          <div class="error-message" id="phoneError"></div>
+        </div>
+
+        <div class="field-group">
+          <label for="emailInput">Email</label>
+          <input id="emailInput" name="email" type="email" placeholder="example@domain.com" />
+          <div class="error-message" id="emailError"></div>
+        </div>
+
+        <div class="button-row">
+          <button id="submitButton" type="submit">Add Contact</button>
+          <button id="cancelButton" type="button" class="secondary hidden">Cancel</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="contacts-section">
+      <div class="section-header">
+        <h2>Contact List</h2>
+        <span id="loadingIndicator" class="loading hidden">Loading contacts...</span>
+      </div>
+      <ul id="contactsList" class="contacts-list"></ul>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
